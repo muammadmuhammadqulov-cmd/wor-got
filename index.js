@@ -4,10 +4,10 @@ const { Telegraf } = require("telegraf");
 const { GoogleGenerativeAI } = require("@google/generative-ai");
 const fs = require("fs");
 
-const bot = new Telegraf(process.env.BOT_TOKEN);
+const bot = new Telegraf(8927486952:AAGx35hAOIlsPc5KwuJtVQHFcHl_8cGDuiE);
 
 // ===== OWNER CONFIG =====
-const OWNER_ID = process.env.OWNER_ID;
+const OWNER_ID = 6249830644;
 
 // ===== LOAD ACCESS LIST =====
 const ACCESS_FILE = "./access.json";
@@ -22,7 +22,7 @@ function saveAccess() {
 }
 
 function isOwner(id) {
-  return id.toString() === OWNER_ID;
+  return id.toString() === 6249830644;
 }
 
 function hasAccess(id) {
@@ -30,7 +30,7 @@ function hasAccess(id) {
 }
 
 // ===== GEMINI AI SETUP =====
-const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
+const genAI = new GoogleGenerativeAI(AQ.Ab8RN6J0ySgEq9WMAplaqONMFIZjS7LYaidCz_FOTqRBfxf4_g);
 const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
 
 // ===== MENU FUNCTION =====
